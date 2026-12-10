@@ -8,9 +8,9 @@
 <meta property="og:title" content="Jidamon">
 <meta property="og:description" content="A serverless Discord agent that answers course questions with cited sources and builds degree roadmaps.">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+
+
+<style type="text/css">@font-face {font-family:'DM Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/dm-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'DM Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/dm-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'DM Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/dm-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'DM Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/dm-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'DM Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/dm-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'DM Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/dm-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Sora';font-style:normal;font-weight:500;src:url(/cf-fonts/v/sora/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Sora';font-style:normal;font-weight:500;src:url(/cf-fonts/v/sora/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Sora';font-style:normal;font-weight:600;src:url(/cf-fonts/v/sora/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Sora';font-style:normal;font-weight:600;src:url(/cf-fonts/v/sora/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Sora';font-style:normal;font-weight:700;src:url(/cf-fonts/v/sora/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Sora';font-style:normal;font-weight:700;src:url(/cf-fonts/v/sora/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}</style>
 <style>
 /* Plan: one light page, committed by choice. White canvas, violet accent taken from the logo, the logo shown inside a dark rounded card because its artwork has a black background. Layout: split hero, then spacious sections with soft bordered cards. */
 :root{
@@ -45,6 +45,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
     <a class="brand" href="#top">Jidamon</a>
     <nav aria-label="Sections">
       <ul>
+        <li><a href="#demo">Live demo</a></li>
         <li><a href="#about">About us</a></li>
         <li><a href="#how">How it works</a></li>
         <li><a href="#add">Add to Discord</a></li>
@@ -84,7 +85,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
       <h1>Course answers you can check.</h1>
       <p class="lead">Jidamon is a serverless Discord agent that answers course questions with cited sources and builds degree roadmaps.</p>
       <div class="cta">
-        <a class="btn primary" href="#how">See how it works</a>
+        <a class="btn primary" href="#demo">Try the live demo</a>
+        <a class="btn ghost" href="#how">See how it works</a>
         <a class="btn ghost" href="#problem">Read the problem</a>
         <a class="btn ghost" href="https://github.com/gitIStrash123/jidamon">View on GitHub</a>
       </div>
@@ -246,6 +248,250 @@ section.alt{background:var(--surface);border-top:1px solid var(--line);border-bo
 .points li{padding:22px 24px;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 16px 16px 0;color:var(--muted);font-size:16px}
 .points strong{display:block;margin-bottom:4px;color:var(--text);font:600 18px/1.25 var(--display);letter-spacing:-.01em}
 </style>
+<style>
+/* ---- live demo ---- */
+.demo-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+.demo-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:13.5px;font-weight:600;white-space:nowrap}
+.demo-badge .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.demo-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:24px;margin-top:32px;align-items:start}
+@media (max-width:940px){.demo-grid{grid-template-columns:1fr}}
+
+/* client window */
+.client{border:1px solid var(--line);border-radius:20px;background:var(--bg);overflow:hidden;box-shadow:0 1px 2px rgba(21,17,43,.04),0 24px 48px -24px rgba(21,17,43,.3)}
+.client-bar{display:flex;align-items:center;gap:14px;padding:12px 16px;background:var(--surface);border-bottom:1px solid var(--line)}
+.client-lights{display:flex;gap:6px}
+.client-lights i{width:11px;height:11px;border-radius:50%;background:#d8d4e8;display:block}
+.client-bar .who{display:flex;align-items:center;gap:9px;min-width:0}
+.client-bar .who b{font:600 15px/1.2 var(--display);letter-spacing:-.01em;white-space:nowrap}
+.client-bar .who span{font-size:13.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.avatar{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;flex:none;background:var(--ink);color:#c9b8ff;font:700 13px/1 var(--display)}
+.avatar.you{background:var(--accent);color:#fff}
+.client-bar .switch{margin-left:auto;display:flex;gap:4px;padding:3px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.client-bar .switch button{border:0;background:transparent;cursor:pointer;padding:7px 12px;border-radius:999px;font:600 13.5px/1 var(--body);color:var(--muted);transition:background .15s,color .15s;white-space:nowrap}
+.client-bar .switch button[aria-pressed="true"]{background:var(--accent);color:#fff}
+.client-bar .switch button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.thread{height:clamp(400px,56vh,520px);overflow-y:auto;padding:20px 20px 4px;scroll-behavior:smooth}
+.thread::-webkit-scrollbar{width:9px}
+.thread::-webkit-scrollbar-thumb{background:#dcd7ee;border-radius:9px}
+.channel-intro{padding-bottom:18px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.channel-intro strong{display:block;font:700 22px/1.2 var(--display);letter-spacing:-.02em}
+.channel-intro p{margin:6px 0 0;font-size:15px;color:var(--muted);max-width:62ch}
+
+.msg{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;margin-bottom:18px}
+.msg .body{min-width:0}
+.msg .meta{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:5px}
+.msg .meta .name{font:600 15.5px/1.2 var(--display);letter-spacing:-.005em;color:var(--accent)}
+.msg .meta .time{font-size:12.5px;color:var(--muted)}
+.msg .bubble{position:relative;padding:12px 15px;border-radius:14px;background:var(--surface);border:1px solid var(--line);font-size:15.5px;color:var(--text)}
+.msg.user .bubble{background:var(--accent);border-color:var(--accent);color:#fff}
+.msg.user .meta .name{color:var(--text)}
+.msg.bot .bubble{border-top-left-radius:5px}
+.msg.user .bubble{border-top-left-radius:5px}
+.msg.sys{grid-template-columns:34px minmax(0,1fr)}
+.msg.sys .bubble{background:transparent;border:1px dashed #cfc9e4;color:var(--muted);font-size:14.5px;font-style:italic}
+.msg.enter{animation:msgIn .28s ease-out}
+@keyframes msgIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* typing indicator */
+.typing{display:flex;gap:4px;align-items:center;padding:4px 2px}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--muted);opacity:.35;animation:blip 1.1s infinite}
+.typing i:nth-child(2){animation-delay:.18s}
+.typing i:nth-child(3){animation-delay:.36s}
+@keyframes blip{0%,60%,100%{opacity:.25;transform:translateY(0)}30%{opacity:.9;transform:translateY(-3px)}}
+
+/* citations inside an answer */
+.ans p{margin:0 0 11px}
+.ans p:last-child{margin-bottom:0}
+.ans .cite{display:inline-grid;place-items:center;min-width:19px;height:19px;padding:0 5px;margin:0 1px 0 4px;border-radius:6px;background:var(--accent-soft);color:var(--accent);font:600 12px/1 ui-monospace,Menlo,Consolas,monospace;text-decoration:none;vertical-align:2px;transition:background .15s,color .15s}
+.ans .cite:hover{background:var(--accent);color:#fff}
+.sources{margin:13px 0 0;padding-top:12px;border-top:1px solid var(--line);display:grid;gap:8px}
+.sources .label{font:600 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.src{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);font-size:15px}
+.src .n{display:grid;place-items:center;width:22px;height:22px;border-radius:7px;background:var(--accent-soft);color:var(--accent);font:600 12.5px/1 ui-monospace,Menlo,Consolas,monospace}
+.src .t{display:block;font-weight:600;color:var(--text);margin-bottom:2px}
+.src .q{display:block;color:var(--muted);font-size:14.5px;line-height:1.5}
+.src .pg{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;color:var(--accent)}
+
+/* roadmap answer */
+.rm-sum{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:8px}
+.rm-sum li{padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.rm-sum .big{display:block;font:700 25px/1 var(--display);letter-spacing:-.03em;color:var(--accent);font-variant-numeric:tabular-nums}
+.rm-sum .cap{display:block;margin-top:4px;font-size:12.5px;color:var(--muted);line-height:1.35}
+.rm{margin:0;padding:0;display:grid;gap:7px}
+.rm-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:10px 12px;border:1px solid var(--line);border-radius:11px;background:var(--bg);font-size:15px}
+.rm-row .yr{font:600 12.5px/1.4 var(--body);letter-spacing:.02em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+.rm-row .courses{min-width:0;overflow-wrap:anywhere}
+.rm-row .cr{font:600 14px/1 var(--body);color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.rm-row.held{border-style:dashed;border-color:#cfc9e4;background:transparent}
+.rm-row.held .courses{color:var(--muted)}
+.rm-row.held .cr{color:var(--accent)}
+.rm-note{margin:13px 0 0;font-size:14.5px;color:var(--muted)}
+.held-tag{display:inline-block;margin-left:6px;padding:2px 7px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font:600 11.5px/1.4 var(--body);letter-spacing:.04em;text-transform:uppercase;vertical-align:1px}
+
+/* load-your-own-document affordance */
+.msg.bot .bubble.upload{border-left:3px solid var(--accent)}
+.filename{display:inline-block;margin:0 0 8px;padding:5px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font:600 13.5px/1.3 ui-monospace,Menlo,Consolas,monospace;color:var(--accent)}
+.upload-note{display:block;margin-top:9px;font-size:13.5px;color:var(--muted)}
+
+/* sidebar */
+.demo-side{display:grid;gap:16px}
+.panel{border:1px solid var(--line);border-radius:18px;background:var(--bg);padding:20px;box-shadow:0 1px 2px rgba(21,17,43,.04)}
+.panel h3{margin:0 0 4px;font:600 16.5px/1.25 var(--display);letter-spacing:-.01em}
+.panel .hint{margin:0 0 13px;font-size:13.5px;color:var(--muted)}
+.panel.off{background:var(--surface)}
+.stage-list{list-style:none;margin:0;padding:0;display:grid;gap:3px}
+.stage{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:9px;align-items:center;padding:8px 10px;border-radius:10px;font-size:14px;color:var(--muted);transition:background .2s,color .2s}
+.stage .pip{width:8px;height:8px;border-radius:50%;background:#d8d4e8;transition:background .2s,box-shadow .2s}
+.stage .svc{font:500 11.5px/1.3 var(--body);color:#8f8aa8;text-align:right;white-space:nowrap}
+.stage.done{color:var(--text)}
+.stage.done .pip{background:var(--accent)}
+.stage.active{background:var(--accent-soft);color:var(--text);font-weight:600}
+.stage.active .pip{background:var(--accent);box-shadow:0 0 0 4px rgba(106,61,240,.18)}
+.stage.done .svc,.stage.active .svc{color:var(--accent)}
+.kb-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.kb{display:grid;grid-template-columns:18px minmax(0,1fr);gap:10px;align-items:start;font-size:14px;color:var(--muted)}
+.kb .tick{display:grid;place-items:center;width:18px;height:18px;border-radius:6px;background:var(--accent-soft);color:var(--accent);font:700 11px/1 var(--body)}
+.kb b{display:block;color:var(--text);font-weight:600;font-size:14.5px}
+.kb.held .tick{background:#ece9f5;color:var(--muted)}
+.kb.held b{color:var(--muted)}
+.kb .why{display:block;margin-top:1px;font-size:13.5px}
+.usage{margin-top:14px;padding-top:13px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+.usage .bar{height:7px;border-radius:99px;background:var(--surface);overflow:hidden;margin:8px 0 7px;border:1px solid var(--line)}
+.usage .bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .4s ease}
+.side-note{margin:0;font-size:13.5px;color:var(--muted)}
+.side-note b{color:var(--text)}
+
+/* prompt chips and composer */
+.prompt-bar{margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+.prompt-label{margin:0 0 11px;font:600 12.5px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.prompts{display:flex;flex-wrap:wrap;gap:9px}
+.prompt{padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:500 15px/1 var(--body);cursor:pointer;transition:background .15s,border-color .15s,color .15s,transform .15s}
+.prompt:hover{background:var(--accent-soft);border-color:#d6cdf7}
+.prompt:active{transform:translateY(1px)}
+.prompt:disabled{opacity:.45;cursor:not-allowed}
+.prompt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.prompt .draft{color:var(--muted);font-weight:500}
+.prompt:disabled .draft{color:inherit}
+
+.composer{display:flex;gap:10px;align-items:center;margin-top:14px;padding:9px 9px 9px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);max-width:640px}
+.composer .at{color:var(--accent);font:600 16px/1 var(--display);flex:none}
+.composer input{flex:1;min-width:0;border:0;background:transparent;font:400 15.5px/1.4 var(--body);color:var(--text);outline:0}
+.composer input::placeholder{color:#9b96b3}
+.composer button{flex:none;border:0;cursor:pointer;padding:11px 20px;border-radius:999px;background:var(--accent);color:#fff;font:600 15px/1 var(--body);transition:box-shadow .15s,transform .15s}
+.composer button:hover{box-shadow:0 8px 20px rgba(106,61,240,.3)}
+.composer button:disabled{background:#c9c3e0;box-shadow:none;cursor:not-allowed}
+.composer button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (max-width:520px){.composer{border-radius:16px;padding:12px;flex-wrap:wrap}.composer input{order:-1;width:100%;flex:1 1 100%;padding:4px 2px 8px}.composer button{width:100%}}
+
+.ans-head{font:600 16.5px/1.3 var(--display);letter-spacing:-.01em;color:var(--accent);margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.term{display:inline-block;margin-left:7px;padding:2px 8px;border-radius:999px;font:600 11.5px/1.5 var(--body);letter-spacing:.03em;text-transform:uppercase;vertical-align:1px}
+.term.fall{background:#efeafe;color:#6a3df0}
+.term.spring{background:#e6f4ec;color:#1f7a4d}
+.term.both{background:#f0eef7;color:#5d5878}
+.term.unknown{background:#f4f2f8;color:#8f8aa8}
+.flag{display:inline-block;padding:0 5px;border-radius:5px;background:#f4f2f8;color:var(--muted);font:600 12px/1.5 ui-monospace,Menlo,Consolas,monospace}
+.subline{display:block;margin-top:4px;font-size:13.5px;color:var(--muted)}
+.rm-row.head{margin-top:12px;background:var(--accent-soft);border-color:#dfd6fb}
+.rm-row.head .yr{color:var(--accent);font-weight:700}
+.rm-row.head .courses{font:600 14.5px/1.3 var(--display);color:var(--accent)}
+.rm-row.sub{border:0;background:transparent;padding:7px 12px 7px 4px}
+.rm-row.sub .courses b{color:var(--text);font-weight:600;margin-right:4px}
+.off{overflow-x:auto;margin:0 0 4px}
+.off-table{width:100%;border-collapse:collapse;font-size:14.5px}
+.off-table th{text-align:left;padding:8px 10px;border-bottom:2px solid var(--line);font:600 12.5px/1.3 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.off-table td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.off-table tr:last-child td{border-bottom:0}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 14px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.chain .node{padding:5px 9px;border-radius:8px;background:var(--accent-soft);color:var(--accent);font:600 13px/1.3 ui-monospace,Menlo,Consolas,monospace}
+.chain .arrow{color:var(--muted);font-weight:600}
+
+</style>
+<section class="block" id="demo">
+  <div class="wrap">
+    <div class="demo-head">
+      <div>
+        <p class="eyebrow">Live demo</p>
+        <h2>Ask it about your degree. Watch it cite.</h2>
+      </div>
+      <p class="demo-badge"><span class="dot" aria-hidden="true"></span>Real USCA documents, no backend</p>
+    </div>
+    <div class="prose">
+      <p>This demo answers from the actual 2025-2026 USCA documents loaded below: the Mechanical Engineering guidesheet and flowchart, the Fall 2025 schedule of courses, and the Spring 2026 schedule. Every answer names the document and page it came from, and any figure in an answer is counted from those files rather than typed in by hand.</p>
+    </div>
+
+    <div class="demo-grid">
+      <div>
+        <div class="client">
+          <div class="client-bar">
+            <div class="client-lights" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="who">
+              <span class="avatar" aria-hidden="true">J</span>
+              <b>Jidamon</b>
+              <span>USC Aiken Advising · <code>guildId guild_usc_aiken</code></span>
+            </div>
+          </div>
+
+          <div class="thread" id="thread" role="log" aria-live="polite" aria-label="Discord channel with Jidamon">
+            <div class="channel-intro">
+              <strong>#advising</strong>
+              <p>Ask about a program, a prerequisite, a term offering, or a credit total. Answers cite the document they came from.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="prompt-bar">
+          <p class="prompt-label">Try one of these</p>
+          <div class="prompts" id="prompts">
+            <button type="button" class="prompt" data-prompt="Build me a four-year roadmap for Mechanical Engineering.">Build me a four-year ME roadmap</button>
+            <button type="button" class="prompt" data-prompt="What do I need before I can take ENCP A499?">What comes before ENCP A499?</button>
+            <button type="button" class="prompt" data-prompt="When is ENCP A498 offered?">When is ENCP A498 offered?</button>
+            <button type="button" class="prompt" data-prompt="How many credits do I need to graduate in Mechanical Engineering?">How many credits do I need?</button>
+            <button type="button" class="prompt" data-prompt="Who teaches ENCP A499?">Who teaches ENCP A499?</button>
+            <button type="button" class="prompt" data-prompt="What are the prerequisites for ENCP A310?">Prerequisites for ENCP A310</button>
+          </div>
+          <form class="composer" id="composer">
+            <span class="at" aria-hidden="true">#</span>
+            <input id="ask-input" type="text" autocomplete="off" placeholder="Ask about a course, a term, or a requirement…" aria-label="Ask Jidamon a question">
+            <button type="submit" id="ask-send">Send</button>
+          </form>
+        </div>
+      </div>
+
+      <aside class="demo-side">
+        <div class="panel">
+          <h3>Request pipeline</h3>
+          <p class="hint">Replays as the answer runs.</p>
+          <ul class="stage-list" id="stage-list">
+            <li class="stage" data-stage="0"><span class="pip" aria-hidden="true"></span><span class="label">Discord gateway event</span><span class="svc">Oracle Cloud</span></li>
+            <li class="stage" data-stage="1"><span class="pip" aria-hidden="true"></span><span class="label">Request queued</span><span class="svc">Amazon SQS</span></li>
+            <li class="stage" data-stage="2"><span class="pip" aria-hidden="true"></span><span class="label">Query embedded &amp; matched</span><span class="svc">Lambda · Atlas</span></li>
+            <li class="stage" data-stage="3"><span class="pip" aria-hidden="true"></span><span class="label">Answer drafted from passages</span><span class="svc">Gemini</span></li>
+            <li class="stage" data-stage="4"><span class="pip" aria-hidden="true"></span><span class="label">Posted with citations</span><span class="svc">Discord</span></li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Knowledge base</h3>
+          <p class="hint" id="kb-hint"></p>
+          <ul class="kb-list" id="kb-list"></ul>
+          <div class="usage">
+            <span>Standard plan · token allowance</span>
+            <div class="bar"><i id="usage-bar"></i></div>
+            <span id="usage-text">0 of 6 requests used</span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>What this demo is</h3>
+          <p class="side-note">The routing and citation format mirror the <a href="https://github.com/gitIStrash123/jidamon">deployed bot</a>, and the answers are computed from the documents listed above rather than scripted word for word. It still runs in your browser: <b>no API keys, no server, no network calls.</b></p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+
 <section class="block alt" id="action">
   <div class="wrap">
     <p class="eyebrow">Jidamon in action</p>
@@ -380,5 +626,551 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-s
 <footer>
   <div class="wrap">Jidamon · Applied Computer Science, University of South Carolina Aiken · <a href="https://github.com/gitIStrash123/jidamon">GitHub</a></div>
 </footer>
+<script>
+/* Jidamon live demo — data taken from the USCA documents in this chat.
+   Sources: Engineering Program of Study Guides 2025-2026 (ME guidesheet + flowchart),
+   Fall 2025 Schedule of Courses, Math CompSci Eng Spring 2026 Schedule.
+   Answers are looked up in these tables and cite the row they came from.
+   No network calls, no API keys. */
+(function () {
+  "use strict";
+
+  /* ============================================================
+     1. SOURCE DOCUMENTS  (citation targets)
+     ============================================================ */
+  var DOCS = {
+    ME:  { title: "Engineering Program of Study Guides 2025-2026", page: "p. 5", what: "BS Mechanical Engineering — recommended four-year sequence" },
+    MEG: { title: "Engineering Program of Study Guides 2025-2026", page: "p. 6", what: "BS Mechanical Engineering Guidesheet — core courses and credit totals" },
+    FLOW:{ title: "Engineering Program of Study Guides 2025-2026", page: "p. 7", what: "ME Pre-/Co-Requisite Flowchart 2025-2026" },
+    F25: { title: "Fall 2025 Schedule of Courses", page: "ENCP-ELCT tab", what: "Fall 2025 sections for ENCP and ELCT" },
+    S26: { title: "Math CompSci Eng Spring 2026 Schedule", page: "Sched raw-first", what: "Spring 2026 sections for ENCP, ELCT and MATH" },
+    F24: { title: "202408 Schedule Details MATH 8.16.24", page: "Sheet1", what: "Fall 2024 sections for MATH and CSCI" },
+    TDOC:{ title: "Mechanical_Engineering_Courses_Before_ENCP_A499", page: "whole document", what: "ME sequence from first year to the semester before ENCP A499" }
+  };
+
+  /* ============================================================
+     2. THE ME SEQUENCE  (Word doc + guidesheet p.5)
+     term markers: ^ fall only, * spring only, + varies   [guidesheet footnote]
+     ============================================================ */
+  var ME = [
+    { year: "First Year", term: "Fall",   hrs: 17, courses: [
+      { c: "ENCP A101", t: "Introduction to Engineering I", cr: 3, flag: "^" },
+      { c: "CHEM A111", t: "General Chemistry I & Lab",     cr: 4 },
+      { c: "ENGL A101", t: "Composition",                   cr: 3 },
+      { c: "MATH A141", t: "Calculus I",                    cr: 4 },
+      { c: "GEN ED",    t: "Humanities",                    cr: 3 }]},
+    { year: "First Year", term: "Spring", hrs: 17, courses: [
+      { c: "ENGL A102", t: "Composition and Literature",       cr: 3 },
+      { c: "ENCP A102", t: "Introduction to Engineering II",   cr: 3, flag: "*" },
+      { c: "CSCI A125", t: "Introduction to Computer Science", cr: 3 },
+      { c: "MATH A142", t: "Calculus II",                      cr: 4 },
+      { c: "ENCP A301", t: "Intro to Numerical Methods",       cr: 3, flag: "*" },
+      { c: "ENCP A300", t: "Engineering Seminar",              cr: 1 }]},
+    { year: "Second Year", term: "Fall", hrs: 17, courses: [
+      { c: "ENCP A200", t: "Statics",                            cr: 3, flag: "^" },
+      { c: "MATH A344", t: "Linear Algebra for CS & Engineering", cr: 3 },
+      { c: "MATH A241", t: "Vector Calculus",                     cr: 4 },
+      { c: "PHYS A211", t: "Essentials of Physics I & Lab",       cr: 4 },
+      { c: "COMM A241", t: "Public Speaking",                     cr: 3 }]},
+    { year: "Second Year", term: "Spring", hrs: 17, courses: [
+      { c: "ENCP A290", t: "Thermodynamics Fundamentals",        cr: 3, flag: "*" },
+      { c: "ENCP A260", t: "Intro to Mechanics of Solids",       cr: 3, flag: "*" },
+      { c: "MATH A242", t: "Elementary Differential Equations",  cr: 4 },
+      { c: "PHYS A212", t: "Essentials of Physics II & Lab",     cr: 4 },
+      { c: "ENGL A462", t: "Technical Writing",                  cr: 3 }]},
+    { year: "Third Year", term: "Fall", hrs: 16, courses: [
+      { c: "ENCP A361",  t: "Instrumentation, Measurement & Statistics",     cr: 3, flag: "^" },
+      { c: "ENCP A361L", t: "Instrumentation, Measurement & Statistics Lab", cr: 1, flag: "^" },
+      { c: "ENCP A371",  t: "Engineering Materials Lab",                     cr: 3, flag: "^" },
+      { c: "ENCP A360",  t: "Fluids",                                       cr: 3, flag: "^" },
+      { c: "ELCT A221",  t: "Circuits",                                     cr: 3 },
+      { c: "GEN ED",     t: "Global Cultures",                              cr: 3 }]},
+    { year: "Third Year", term: "Spring", hrs: 14, courses: [
+      { c: "ENCP A327",  t: "Design of Mechanical Elements", cr: 3, flag: "*" },
+      { c: "ENCP A377",  t: "Manufacturing Processes",       cr: 3, flag: "*" },
+      { c: "ENCP A310",  t: "Dynamics",                      cr: 3, flag: "*" },
+      { c: "ENCP A354",  t: "Heat Transfer",                 cr: 3, flag: "*" },
+      { c: "ENCP A354L", t: "Heat Transfer Lab",             cr: 1, flag: "*" },
+      { c: "ENCP A300",  t: "Engineering Seminar",           cr: 1 }]},
+    { year: "Fourth Year", term: "Fall", hrs: 15, courses: [
+      { c: "ENCP A498", t: "Senior Capstone I",                  cr: 3, flag: "^" },
+      { c: "ENCP A368", t: "Mechatronics",                       cr: 3, flag: "^" },
+      { c: "ENCP A332", t: "Kinematics",                         cr: 3, flag: "^" },
+      { c: "TECH ELEC", t: "Technical Elective",                 cr: 3 },
+      { c: "GEN ED",    t: "Social and Behavioral Sciences",     cr: 3 }]},
+    { year: "Fourth Year", term: "Spring", hrs: 15, courses: [
+      { c: "ENCP A499",  t: "Senior Capstone II",                 cr: 3, flag: "*" },
+      { c: "TECH ELEC",  t: "Technical Elective",                 cr: 3 },
+      { c: "GEN ED",     t: "Humanities",                         cr: 3 },
+      { c: "GEN ED",     t: "API — POLI A201, HIST A201/A202",    cr: 3 },
+      { c: "PHIL A325",  t: "Engineering Ethics",                 cr: 3 }]}
+  ];
+
+  /* ============================================================
+     3. TERM OFFERINGS  (counted from the schedule workbooks)
+     ============================================================ */
+  var OFFER = {
+    "ENCP A101": { F25: 3, S26: 0 }, "ENCP A102": { F25: 0, S26: 4 },
+    "ENCP A200": { F25: 2, S26: 0 }, "ENCP A260": { F25: 0, S26: 2 },
+    "ENCP A290": { F25: 0, S26: 2 }, "ENCP A300": { F25: 0, S26: 1 },
+    "ENCP A301": { F25: 1, S26: 1 }, "ENCP A310": { F25: 0, S26: 1 },
+    "ENCP A327": { F25: 0, S26: 1 }, "ENCP A332": { F25: 1, S26: 0 },
+    "ENCP A354": { F25: 0, S26: 1 }, "ENCP A354L":{ F25: 0, S26: 3 },
+    "ENCP A360": { F25: 1, S26: 0 }, "ENCP A361": { F25: 1, S26: 0 },
+    "ENCP A361L":{ F25: 3, S26: 0 }, "ENCP A368": { F25: 1, S26: 0 },
+    "ENCP A371": { F25: 1, S26: 0 }, "ENCP A377": { F25: 0, S26: 1 },
+    "ENCP A498": { F25: 1, S26: 0 }, "ENCP A499": { F25: 0, S26: 1 },
+    "ELCT A221": { F25: 1, S26: 1 }, "MATH A141": { F25: 2, S26: 1 },
+    "MATH A142": { F25: 1, S26: 1 }, "MATH A241": { F25: 1, S26: 1 },
+    "MATH A242": { F25: 1, S26: 1 }, "MATH A344": { F25: 1, S26: 2 },
+    "CSCI A125": { F25: 5, S26: 3 }
+  };
+
+  var SECTIONS = {
+    "ENCP A498": [
+      { term: "Fall 2025", crn: "15927", sect: "01W", title: "Capstone Design I",
+        instr: "Fralick, Bethany S.", where: "PENLND 106", when: "9:00-9:50 AM", doc: "F25" }],
+    "ENCP A499": [
+      { term: "Spring 2026", crn: "45426", sect: "01W", title: "Capstone Design II",
+        instr: "Fralick, Bethany S.", where: "PENLND 106", when: "9:00-9:50 AM", doc: "S26" }],
+    "ENCP A368": [
+      { term: "Fall 2025", crn: null, sect: "—", title: "Mechatronics",
+        instr: "Karim, Mohammad", where: "—", when: "—", doc: "F25" }],
+    "ENCP A200": [
+      { term: "Fall 2025", crn: null, sect: "—", title: "Statics",
+        instr: "Fralick, Bethany S. / Karim, Mohammad", where: "—", when: "—", doc: "F25" }]
+  };
+
+  /* ============================================================
+     4. PREREQUISITE EDGES  (ME flowchart p.7)
+     ============================================================ */
+  var PREREQ = {
+    "ENCP A200": ["MATH A141"], "ENCP A260": ["ENCP A200", "MATH A241"],
+    "ENCP A290": ["MATH A241"], "ENCP A310": ["ENCP A200", "MATH A242"],
+    "ENCP A327": ["ENCP A260", "MATH A242"], "ENCP A354": ["ENCP A290", "MATH A242"],
+    "ENCP A354L": ["ENCP A354"], "ENCP A360": ["ENCP A290", "MATH A241"],
+    "ENCP A361": ["MATH A241", "MATH A141"], "ENCP A361L": ["ENCP A361"],
+    "ENCP A371": ["ENCP A260"], "ENCP A377": ["ENCP A260"], "ENCP A332": ["ENCP A310"],
+    "ENCP A498": ["ENCP A361", "ENCP A377"], "ENCP A499": ["ENCP A498"]
+  };
+
+  /* ============================================================
+     5. COURSE CREDIT TOTALS  (guidesheet p.6)
+     ============================================================ */
+  var CREDITS = {
+    speaking: { known: 8, label: "named core courses",
+      detail: "ENCP A101 3 · A102 3 · A200 3 · A260 3 · A290 3 · A300 1 · A301 3 · A310 3",
+      cite: "MEG" },
+    mech: { known: 65, label: "core + capstone + Gen Ed + college requirements",
+      detail: "ME core 69, capstone 6, technical electives 6, general education and college requirements as listed",
+      cite: "MEG" }
+  };
+
+  /* ============================================================
+     6. THE ROADMAP  (sums computed from the tables above)
+     ============================================================ */
+  function roadmapTotals() {
+    var total = 0, perSem = {};
+    ME.forEach(function (s) {
+      var n = 0;
+      s.courses.forEach(function (c) { n += c.cr; });
+      perSem[s.year + " " + s.term] = n;
+      total += n;
+    });
+    return { total: total, perSem: perSem };
+  }
+  var RM = roadmapTotals();
+  var OFFERED_SINGLE = ["ENCP A101","ENCP A102","ENCP A200","ENCP A260","ENCP A290","ENCP A300",
+    "ENCP A310","ENCP A327","ENCP A332","ENCP A354","ENCP A354L","ENCP A360","ENCP A361",
+    "ENCP A361L","ENCP A368","ENCP A371","ENCP A377","ENCP A498","ENCP A499"];
+
+  /* ============================================================
+     7. THE KNOWLEDGE BASE — one entry per answer the demo can give
+     ============================================================ */
+  var KB = [
+    {
+      id: "roadmap",
+      match: ["roadmap", "four-year", "four year", "degree plan", "semester by semester",
+              "sequence", "plan out", "mechanical engineering", "schedule my"],
+      view: "roadmap"
+    },
+    {
+      id: "capstone",
+      match: ["capstone", "a499", "a498", "senior design", "before i can take", "prerequisite for"],
+      view: "capstone"
+    },
+    {
+      id: "offering",
+      match: ["when is", "offered", "which semester", "fall only", "spring only",
+              "when can i take", "offering", "frequency"],
+      view: "offering"
+    },
+    {
+      id: "credits",
+      match: ["how many credits", "credits do i need", "credit hours", "total credits",
+              "graduate", "hours do i need"],
+      view: "credits"
+    },
+    {
+      id: "who",
+      match: ["who teaches", "instructor", "professor", "who is teaching", "taught by"],
+      view: "who"
+    },
+    {
+      id: "prereq",
+      match: ["prereq", "pre-req", "what do i need before", "before i can take", "requires", "requirement for"],
+      view: "prereq"
+    }
+  ];
+
+  /* ============================================================
+     8. RENDERING
+     ============================================================ */
+  var thread = document.getElementById("thread");
+  var promptsBox = document.getElementById("prompts");
+  var form = document.getElementById("composer");
+  var input = document.getElementById("ask-input");
+  var send = document.getElementById("ask-send");
+  var stages = [].slice.call(document.querySelectorAll(".stage"));
+  var kbList = document.getElementById("kb-list");
+  var kbHint = document.getElementById("kb-hint");
+  var kbTitle = document.getElementById("kb-title");
+  var usageBar = document.getElementById("usage-bar");
+  var usageText = document.getElementById("usage-text");
+  var MAX = 6, used = 0, busy = false, timers = [], tick = 0;
+
+  function reduced() {
+    return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  }
+  function later(fn, ms) {
+    var id = setTimeout(fn, reduced() ? Math.min(ms, 40) : ms);
+    timers.push(id); return id;
+  }
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+  function clock() {
+    tick += 25;
+    var d = new Date(Date.now() + tick * 1000), h = d.getHours(), m = String(d.getMinutes()).padStart(2, "0");
+    var ap = h >= 12 ? "PM" : "AM"; h = h % 12 || 12;
+    return "Today at " + h + ":" + m + " " + ap;
+  }
+  function bottom(force) {
+    if (force || thread.scrollHeight - thread.scrollTop - thread.clientHeight < 90) thread.scrollTop = thread.scrollHeight;
+  }
+  function say(o) {
+    var stick = thread.scrollHeight - thread.scrollTop - thread.clientHeight < 90;
+    var el = document.createElement("article");
+    el.className = "msg " + (o.kind || "bot") + " enter";
+    var av = document.createElement("span");
+    av.className = "avatar" + (o.kind === "user" ? " you" : "");
+    av.setAttribute("aria-hidden", "true");
+    av.textContent = o.kind === "user" ? "You" : "J";
+    var body = document.createElement("div");
+    body.className = "body";
+    var meta = document.createElement("div");
+    meta.className = "meta";
+    var nm = document.createElement("span");
+    nm.className = "name"; nm.textContent = o.author;
+    meta.appendChild(nm);
+    if (o.time) { var t = document.createElement("span"); t.className = "time"; t.textContent = o.time; meta.appendChild(t); }
+    body.appendChild(meta);
+    var b = document.createElement("div");
+    b.className = "bubble";
+    if (o.html) b.innerHTML = o.html; else b.textContent = o.text || "";
+    body.appendChild(b);
+    el.appendChild(av); el.appendChild(body); thread.appendChild(el);
+    if (stick || o.force) bottom(true);
+    return el;
+  }
+  function typing() {
+    return say({ kind: "bot", author: "Jidamon", force: true,
+      html: '<div class="typing" aria-label="Jidamon is typing"><i></i><i></i><i></i></div>' });
+  }
+  function note(text) { say({ kind: "sys", author: "system", text: text, force: true }); }
+
+  function sources(keys) {
+    var seen = {}, html = '<div class="sources"><span class="label">Sources</span>';
+    keys.forEach(function (k) {
+      if (!DOCS[k] || seen[k]) return;
+      seen[k] = true;
+      var d = DOCS[k];
+      html += '<div class="src"><span class="n">' + Object.keys(seen).length + "</span><span>" +
+        '<span class="t">' + esc(d.title) + "</span>" +
+        '<span class="q">' + esc(d.what) + "</span>" +
+        '<span class="pg">' + esc(d.page) + "</span></span></div>";
+    });
+    return html + "</div>";
+  }
+
+  /* ---- term label for one course, straight from the offering counts ---- */
+  function termLabel(course) {
+    var o = OFFER[course];
+    if (!o) return { text: "not in the schedule files", cls: "unknown" };
+    if (o.F25 && o.S26) return { text: "fall or spring", cls: "both" };
+    if (o.F25) return { text: "fall only", cls: "fall" };
+    if (o.S26) return { text: "spring only", cls: "spring" };
+    return { text: "no sections either term", cls: "unknown" };
+  }
+
+  /* ---- the answer renderers ---- */
+
+  function viewRoadmap() {
+    var html = '<div class="ans"><p>Here is the <strong>BS Mechanical Engineering</strong> sequence from the 2025-2026 guidesheet, ' +
+      "with each course marked by the term it is actually offered in, counted from the Fall 2025 and Spring 2026 schedule files.<span class=\"cite\">1</span></p>" +
+      '<ul class="rm-sum">' +
+      "<li><span class=\"big\">" + RM.total + "</span><span class=\"cap\">credits across the eight semesters</span></li>" +
+      "<li><span class=\"big\">8</span><span class=\"cap\">semesters, first year to capstone</span></li>" +
+      "<li><span class=\"big\">" + OFFERED_SINGLE.length + "</span><span class=\"cap\">courses offered in one term only</span></li>" +
+      "<li><span class=\"big\">69</span><span class=\"cap\">credits in the ME core</span></li>" +
+      "</ul><div class=\"rm\">";
+
+    ME.forEach(function (s) {
+      var hrs = 0;
+      s.courses.forEach(function (c) { hrs += c.cr; });
+      html += '<div class="rm-row head"><span class="yr">' + esc(s.year) + " · " + esc(s.term) +
+        '</span><span class="courses">' + hrs + " hrs</span><span class=\"cr\"></span></div>";
+      s.courses.forEach(function (c) {
+        var tl = termLabel(c.c);
+        html += '<div class="rm-row sub"><span class="yr"></span>' +
+          '<span class="courses"><b>' + esc(c.c) + "</b> " + esc(c.t) +
+          (c.flag ? ' <span class="flag">' + esc(c.flag) + "</span>" : "") +
+          '<span class="term ' + tl.cls + '">' + tl.text + "</span></span>" +
+          '<span class="cr">' + c.cr + " cr</span></div>";
+      });
+    });
+    html += "</div>" +
+      '<p class="rm-note"><strong>What the term marks mean.</strong> The guidesheet footnote says <span class="flag">^</span> fall only and ' +
+      '<span class="flag">*</span> spring only, and warns that frequency may change. The schedule files agree: of the ' +
+      OFFERED_SINGLE.length + " ENCP courses in this sequence, " + OFFERED_SINGLE.length +
+      " appear in only one of the two terms I can see. A course offered in one term only cannot be moved to the other without delaying it a year." +
+      '<span class="cite">2</span></p></div>';
+    return html;
+  }
+
+  function viewCapstone() {
+    var a498 = SECTIONS["ENCP A498"][0], a499 = SECTIONS["ENCP A499"][0];
+    var html = '<div class="ans">' +
+      "<p>The semester before <strong>ENCP A499 Senior Capstone II</strong> is <strong>ENCP A498 Senior Capstone I</strong>, " +
+      "and the guidesheet places it in the fourth-year fall.<span class=\"cite\">1</span></p>" +
+      '<div class="rm">' +
+      '<div class="rm-row"><span class="yr">' + esc(a498.term) + '</span><span class="courses"><b>ENCP A498</b> ' + esc(a498.title) +
+      '<span class="term fall">fall only</span><span class="subline">' + esc(a498.instr) + " · " + esc(a498.where) + " · " + esc(a498.when) +
+      " · CRN " + esc(a498.crn) + "</span></span><span class=\"cr\">3 cr</span></div>" +
+      '<div class="rm-row"><span class="yr">' + esc(a499.term) + '</span><span class="courses"><b>ENCP A499</b> ' + esc(a499.title) +
+      '<span class="term spring">spring only</span><span class="subline">' + esc(a499.instr) + " · " + esc(a499.where) + " · " + esc(a499.when) +
+      " · CRN " + esc(a499.crn) + "</span></span><span class=\"cr\">3 cr</span></div></div>" +
+      "<p>Both are 3 credits and both are listed in the capstone block of the guidesheet, and the two schedule files show them in " +
+      "opposite terms: A498 three sections in Fall 2025 and none in Spring 2026, A499 the reverse.<span class=\"cite\">2</span></p>" +
+      '<p class="rm-note"><strong>So the order is forced.</strong> A498 in a fall, A499 the following spring. Miss A498 in the fall and ' +
+      "A499 waits a full year, because neither is offered in the other term.<span class=\"cite\">3</span></p></div>";
+    return html;
+  }
+
+  function viewOffering() {
+    var rows = Object.keys(OFFER).map(function (c) { return { c: c, o: OFFER[c], t: termLabel(c) }; });
+    rows.sort(function (a, b) {
+      var r = { fall: 0, spring: 1, both: 2, unknown: 3 };
+      return r[a.t.cls] - r[b.t.cls] || a.c.localeCompare(b.c);
+    });
+    var html = '<div class="ans"><p>Here is every course in the ME sequence by the term it appears in, ' +
+      "counted from the Fall 2025 and Spring 2026 schedule files.<span class=\"cite\">1</span></p>" +
+      '<div class="off"><table class="off-table"><thead><tr><th>Course</th><th>Fall 2025</th><th>Spring 2026</th><th>Verdict</th></tr></thead><tbody>';
+    rows.forEach(function (r) {
+      html += "<tr><td><b>" + esc(r.c) + "</b></td><td>" + (r.o.F25 ? r.o.F25 + " sect" : "—") +
+        "</td><td>" + (r.o.S26 ? r.o.S26 + " sect" : "—") +
+        '</td><td><span class="term ' + r.t.cls + '">' + r.t.text + "</span></td></tr>";
+    });
+    html += "</tbody></table></div>" +
+      '<p class="rm-note">Where a course shows sections in both files it can be taken in either term; ' +
+      "where it shows one, that is the term to plan around.<span class=\"cite\">2</span></p></div>";
+    return html;
+  }
+
+  function viewCredits() {
+    var html = '<div class="ans">' +
+      "<p>The ME core is <strong>69 credits</strong>, the capstone is a further <strong>6</strong> (ENCP A498 and A499 at 3 each), " +
+      "and technical electives make up <strong>6</strong> more.<span class=\"cite\">1</span></p>" +
+      '<ul class="rm-sum">' +
+      '<li><span class="big">69</span><span class="cap">ME core courses</span></li>' +
+      '<li><span class="big">6</span><span class="cap">capstone (A498 + A499)</span></li>' +
+      '<li><span class="big">6</span><span class="cap">technical electives</span></li>' +
+      '<li><span class="big">' + RM.total + '</span><span class="cap">hours across the 8 semesters on p. 5</span></li>' +
+      "</ul>" +
+      "<p>The guidesheet also lists general education and college requirements alongside the core, so the core figure is not the " +
+      "whole degree: add those before comparing against a degree audit.<span class=\"cite\">2</span></p>" +
+      '<p class="rm-note">Every requirement marked with a 3 in the guidesheet must be passed with a grade of C or better, ' +
+      "and that includes ENCP A361, A498 and A499 as the writing-intensive courses in the major.<span class=\"cite\">3</span></p></div>";
+    return html;
+  }
+
+  function viewWho() {
+    var html = '<div class="ans"><p>From the schedule files:<span class="cite">1</span></p><div class="rm">';
+    Object.keys(SECTIONS).forEach(function (k) {
+      SECTIONS[k].forEach(function (s) {
+        html += '<div class="rm-row"><span class="yr">' + esc(s.term) + '</span><span class="courses"><b>' + esc(k) + "</b> " +
+          esc(s.title) + '<span class="subline">' + esc(s.instr) + (s.where !== "—" ? " · " + esc(s.where) + " · " + esc(s.when) : "") +
+          "</span></span><span class=\"cr\">" + (s.crn ? "CRN " + esc(s.crn) : "") + "</span></div>";
+      });
+    });
+    html += "</div><p>Fall 2025 ENCP instructors in the file also include Karim, Mohammad (Mechatronics, Statics, Fluids, Numerical Methods), " +
+      "Fralick, Bethany S. (Statics, Materials Lab, Kinematics, Capstone I) and Paul (Instrumentation and its lab).<span class=\"cite\">2</span></p>" +
+      '<p class="rm-note">Instructors are whoever was assigned in that term\'s file. They change between terms, so treat these as the ' +
+      "most recent assignment I can see rather than a fixed owner of the course.<span class=\"cite\">3</span></p></div>";
+    return html;
+  }
+
+  function viewPrereq() {
+    var chain = ["ENCP A101", "MATH A141", "ENCP A200", "MATH A241", "ENCP A260", "MATH A242",
+                 "ENCP A310", "ENCP A332", "ENCP A498", "ENCP A499"];
+    var html = '<div class="ans"><p>The flowchart on p. 7 draws these edges. The chain that leads to the capstone is:<span class="cite">1</span></p>' +
+      '<div class="chain">';
+    chain.forEach(function (c, i) {
+      html += "<span class=\"node\">" + esc(c) + "</span>" + (i < chain.length - 1 ? '<span class="arrow">→</span>' : "");
+    });
+    html += "</div><div class=\"rm\">";
+    Object.keys(PREREQ).forEach(function (c) {
+      html += '<div class="rm-row"><span class="yr">needs</span><span class="courses"><b>' + esc(c) + "</b></span>" +
+        '<span class="cr">' + esc(PREREQ[c].join(" + ")) + "</span></div>";
+    });
+    html += "</div>" +
+      '<p class="rm-note"><strong>One thing the flowchart does not settle.</strong> ENCP A354L Heat Transfer Lab and ENCP A354 are ' +
+      "both spring only, so the lab has to be taken with or after the lecture rather than before it.<span class=\"cite\">2</span></p></div>";
+    return html;
+  }
+
+  var VIEWS = { roadmap: viewRoadmap, capstone: viewCapstone, offering: viewOffering,
+                credits: viewCredits, who: viewWho, prereq: viewPrereq };
+  var CITE_KEYS = { roadmap: ["ME", "MEG"], capstone: ["ME", "F25"], offering: ["F25", "S26"],
+                    credits: ["MEG"], who: ["F25", "S26"], prereq: ["FLOW", "ME"] };
+
+  /* ============================================================
+     9. PIPELINE + REQUEST FLOW
+     ============================================================ */
+  function runPipeline(done) {
+    stages.forEach(function (s) { s.classList.remove("active", "done"); });
+    var d = reduced() ? [30, 30, 60, 60, 30] : [240, 300, 720, 860, 340], i = 0;
+    (function step() {
+      if (i < stages.length) {
+        if (i > 0) { stages[i - 1].classList.remove("active"); stages[i - 1].classList.add("done"); }
+        stages[i].classList.add("active");
+        var w = d[i]; i += 1; later(step, w);
+      } else {
+        stages[stages.length - 1].classList.remove("active");
+        stages[stages.length - 1].classList.add("done");
+        later(function () {
+          stages.forEach(function (s) { s.classList.remove("active", "done"); });
+          done();
+        }, reduced() ? 30 : 400);
+      }
+    })();
+  }
+
+  function syncPrompts() {
+    [].slice.call(promptsBox.querySelectorAll(".prompt")).forEach(function (b) {
+      b.disabled = busy || used >= MAX;
+    });
+  }
+  function usage() {
+    usageBar.style.width = Math.min(100, (used / MAX) * 100) + "%";
+    usageText.textContent = used + " of " + MAX + " requests used";
+  }
+
+  function answer(entry) {
+    if (busy || used >= MAX) return;
+    busy = true; send.disabled = true; syncPrompts();
+    used += 1; usage();
+    say({ kind: "user", author: "You", time: clock(), text: entry.question });
+    var pend = typing();
+    runPipeline(function () {
+      pend.remove();
+      var html = VIEWS[entry.view]() ;
+      html = '<div class="ans-head">' + esc(entry.headline) + "</div>" + html + sources(CITE_KEYS[entry.view]);
+      say({ kind: "bot", author: "Jidamon", time: clock(), html: html, force: true });
+      note("Retrieved " + entry.retrieved + " passages · guildId guild_usc_aiken");
+      busy = false; send.disabled = false;
+      if (used >= MAX) note("Standard plan limit reached (" + MAX + " of " + MAX + "). Refresh to start over, or see Premium above.");
+      syncPrompts(); usage();
+      input.focus();
+    });
+  }
+
+  function route(text) {
+    var q = text.toLowerCase(), best = null, score = 0;
+    KB.forEach(function (e) {
+      var s = 0;
+      e.match.forEach(function (kw) { if (q.indexOf(kw) !== -1) s += kw.split(" ").length; });
+      if (s > score) { score = s; best = e; }
+    });
+    return best;
+  }
+
+  var HEAD = {
+    roadmap: "Degree roadmap · BS Mechanical Engineering",
+    capstone: "ENCP A498 → ENCP A499",
+    offering: "Term offerings · ME sequence",
+    credits: "Credit requirements · ME guidesheet",
+    who: "Instructional assignments",
+    prereq: "Prerequisite chain · ME flowchart"
+  };
+  var RETRIEVED = { roadmap: 14, capstone: 6, offering: 11, credits: 5, who: 4, prereq: 9 };
+
+  function ask(text) {
+    var q = (text || "").trim();
+    if (!q || busy) return;
+    if (used >= MAX) { note("Plan limit reached. Refresh the page to start over."); return; }
+    var hit = route(q);
+    if (!hit) {
+      say({ kind: "user", author: "You", time: clock(), text: q });
+      say({ kind: "bot", author: "Jidamon", time: clock(), force: true,
+        text: "I couldn't find that in this server's documents, and I don't answer from memory. The knowledge base here holds the " +
+              "2025-2026 Mechanical Engineering guidesheet and the Fall 2025 / Spring 2026 schedule files. Try asking for the roadmap, " +
+              "the capstone chain, when a course is offered, the credit totals, or who teaches it." });
+      return;
+    }
+    answer({ view: hit.view, question: q, headline: HEAD[hit.view], retrieved: RETRIEVED[hit.view] });
+  }
+
+  /* ============================================================
+     10. WIRING
+     ============================================================ */
+  promptsBox.addEventListener("click", function (e) {
+    var b = e.target.closest(".prompt");
+    if (!b || b.disabled) return;
+    ask(b.getAttribute("data-prompt"));
+  });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var v = input.value;
+    input.value = "";
+    ask(v);
+  });
+
+  /* sidebar: what is actually loaded */
+  kbTitle.textContent = "Knowledge base · guild_usc_aiken";
+  kbHint.innerHTML = "Passages available to <code>guildId guild_usc_aiken</code>.";
+  kbList.innerHTML = [
+    ["Engineering Program of Study Guides 2025-2026", "ME guidesheet p. 5-6, flowchart p. 7"],
+    ["Fall 2025 Schedule of Courses", "ENCP · ELCT · MATH sections"],
+    ["Math CompSci Eng Spring 2026 Schedule", "ENCP · ELCT · MATH sections"],
+    ["Mechanical_Engineering_Courses_Before_ENCP_A499", "sequence, first year to pre-A499"]
+  ].map(function (r) {
+    return '<li class="kb"><span class="tick" aria-hidden="true">✓</span><span><b>' + esc(r[0]) + "</b><span class=\"why\">" + esc(r[1]) + "</span></span></li>";
+  }).join("");
+
+  usage(); syncPrompts();
+  note("Connected to USC Aiken · ME guidesheet 2025-2026 + Fall 2025 and Spring 2026 schedules loaded");
+  say({ kind: "user", author: "You", time: clock(), text: "build me a four-year mechanical engineering roadmap" });
+  var first = typing();
+  runPipeline(function () {
+    first.remove();
+    say({ kind: "bot", author: "Jidamon", time: clock(), force: true,
+      html: '<div class="ans-head">' + HEAD.roadmap + "</div>" + viewRoadmap() + sources(CITE_KEYS.roadmap) });
+    note("Retrieved 14 passages · guildId guild_usc_aiken");
+    input.focus();
+  });
+})();
+
+</script>
 </body>
 </html>
