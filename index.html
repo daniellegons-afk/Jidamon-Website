@@ -8,9 +8,9 @@
 <meta property="og:title" content="Jidamon">
 <meta property="og:description" content="A serverless Discord agent that answers course questions with cited sources and builds degree roadmaps.">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+
+
+<style type="text/css">@font-face {font-family:'DM Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/dm-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'DM Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/dm-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'DM Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/dm-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'DM Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/dm-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'DM Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/dm-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'DM Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/dm-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Sora';font-style:normal;font-weight:500;src:url(/cf-fonts/v/sora/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Sora';font-style:normal;font-weight:500;src:url(/cf-fonts/v/sora/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Sora';font-style:normal;font-weight:600;src:url(/cf-fonts/v/sora/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Sora';font-style:normal;font-weight:600;src:url(/cf-fonts/v/sora/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Sora';font-style:normal;font-weight:700;src:url(/cf-fonts/v/sora/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Sora';font-style:normal;font-weight:700;src:url(/cf-fonts/v/sora/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}</style>
 <style>
 /* Plan: one light page, committed by choice. White canvas, violet accent taken from the logo, the logo shown inside a dark rounded card because its artwork has a black background. Layout: split hero, then spacious sections with soft bordered cards. */
 :root{
@@ -45,6 +45,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
     <a class="brand" href="#top">Jidamon</a>
     <nav aria-label="Sections">
       <ul>
+        <li><a href="#demo">Live demo</a></li>
         <li><a href="#about">About us</a></li>
         <li><a href="#how">How it works</a></li>
         <li><a href="#add">Add to Discord</a></li>
@@ -84,8 +85,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
       <h1>Course answers you can check.</h1>
       <p class="lead">Jidamon is a serverless Discord agent that answers course questions with cited sources and builds degree roadmaps.</p>
       <div class="cta">
-        <a class="btn primary" href="#how">See how it works</a>
-        <a class="btn ghost" href="#problem">Read the problem</a>
+        <a class="btn primary" href="#demo">Try the live demo</a>
+        <a class="btn ghost" href="#how">See how it works</a>
         <a class="btn ghost" href="https://github.com/gitIStrash123/jidamon">View on GitHub</a>
       </div>
       <ul class="chips" aria-label="Technology">
@@ -246,6 +247,232 @@ section.alt{background:var(--surface);border-top:1px solid var(--line);border-bo
 .points li{padding:22px 24px;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 16px 16px 0;color:var(--muted);font-size:16px}
 .points strong{display:block;margin-bottom:4px;color:var(--text);font:600 18px/1.25 var(--display);letter-spacing:-.01em}
 </style>
+<style>
+/* ---- live demo ---- */
+.demo-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+.demo-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:13.5px;font-weight:600;white-space:nowrap}
+.demo-badge .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.demo-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:24px;margin-top:32px;align-items:start}
+@media (max-width:940px){.demo-grid{grid-template-columns:1fr}}
+
+/* client window */
+.client{border:1px solid var(--line);border-radius:20px;background:var(--bg);overflow:hidden;box-shadow:0 1px 2px rgba(21,17,43,.04),0 24px 48px -24px rgba(21,17,43,.3)}
+.client-bar{display:flex;align-items:center;gap:14px;padding:12px 16px;background:var(--surface);border-bottom:1px solid var(--line)}
+.client-lights{display:flex;gap:6px}
+.client-lights i{width:11px;height:11px;border-radius:50%;background:#d8d4e8;display:block}
+.client-bar .who{display:flex;align-items:center;gap:9px;min-width:0}
+.client-bar .who b{font:600 15px/1.2 var(--display);letter-spacing:-.01em;white-space:nowrap}
+.client-bar .who span{font-size:13.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.avatar{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;flex:none;background:var(--ink);color:#c9b8ff;font:700 13px/1 var(--display)}
+.avatar.you{background:var(--accent);color:#fff}
+.client-bar .switch{margin-left:auto;display:flex;gap:4px;padding:3px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.client-bar .switch button{border:0;background:transparent;cursor:pointer;padding:7px 12px;border-radius:999px;font:600 13.5px/1 var(--body);color:var(--muted);transition:background .15s,color .15s;white-space:nowrap}
+.client-bar .switch button[aria-pressed="true"]{background:var(--accent);color:#fff}
+.client-bar .switch button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.thread{height:clamp(400px,56vh,520px);overflow-y:auto;padding:20px 20px 4px;scroll-behavior:smooth}
+.thread::-webkit-scrollbar{width:9px}
+.thread::-webkit-scrollbar-thumb{background:#dcd7ee;border-radius:9px}
+.channel-intro{padding-bottom:18px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.channel-intro strong{display:block;font:700 22px/1.2 var(--display);letter-spacing:-.02em}
+.channel-intro p{margin:6px 0 0;font-size:15px;color:var(--muted);max-width:62ch}
+
+.msg{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;margin-bottom:18px}
+.msg .body{min-width:0}
+.msg .meta{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:5px}
+.msg .meta .name{font:600 15.5px/1.2 var(--display);letter-spacing:-.005em;color:var(--accent)}
+.msg .meta .time{font-size:12.5px;color:var(--muted)}
+.msg .bubble{position:relative;padding:12px 15px;border-radius:14px;background:var(--surface);border:1px solid var(--line);font-size:15.5px;color:var(--text)}
+.msg.user .bubble{background:var(--accent);border-color:var(--accent);color:#fff}
+.msg.user .meta .name{color:var(--text)}
+.msg.bot .bubble{border-top-left-radius:5px}
+.msg.user .bubble{border-top-left-radius:5px}
+.msg.sys{grid-template-columns:34px minmax(0,1fr)}
+.msg.sys .bubble{background:transparent;border:1px dashed #cfc9e4;color:var(--muted);font-size:14.5px;font-style:italic}
+.msg.enter{animation:msgIn .28s ease-out}
+@keyframes msgIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* typing indicator */
+.typing{display:flex;gap:4px;align-items:center;padding:4px 2px}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--muted);opacity:.35;animation:blip 1.1s infinite}
+.typing i:nth-child(2){animation-delay:.18s}
+.typing i:nth-child(3){animation-delay:.36s}
+@keyframes blip{0%,60%,100%{opacity:.25;transform:translateY(0)}30%{opacity:.9;transform:translateY(-3px)}}
+
+/* citations inside an answer */
+.ans p{margin:0 0 11px}
+.ans p:last-child{margin-bottom:0}
+.ans .cite{display:inline-grid;place-items:center;min-width:19px;height:19px;padding:0 5px;margin:0 1px 0 4px;border-radius:6px;background:var(--accent-soft);color:var(--accent);font:600 12px/1 ui-monospace,Menlo,Consolas,monospace;text-decoration:none;vertical-align:2px;transition:background .15s,color .15s}
+.ans .cite:hover{background:var(--accent);color:#fff}
+.sources{margin:13px 0 0;padding-top:12px;border-top:1px solid var(--line);display:grid;gap:8px}
+.sources .label{font:600 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.src{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);font-size:15px}
+.src .n{display:grid;place-items:center;width:22px;height:22px;border-radius:7px;background:var(--accent-soft);color:var(--accent);font:600 12.5px/1 ui-monospace,Menlo,Consolas,monospace}
+.src .t{display:block;font-weight:600;color:var(--text);margin-bottom:2px}
+.src .q{display:block;color:var(--muted);font-size:14.5px;line-height:1.5}
+.src .pg{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;color:var(--accent)}
+
+/* roadmap answer */
+.rm-sum{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:8px}
+.rm-sum li{padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.rm-sum .big{display:block;font:700 25px/1 var(--display);letter-spacing:-.03em;color:var(--accent);font-variant-numeric:tabular-nums}
+.rm-sum .cap{display:block;margin-top:4px;font-size:12.5px;color:var(--muted);line-height:1.35}
+.rm{margin:0;padding:0;display:grid;gap:7px}
+.rm-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:10px 12px;border:1px solid var(--line);border-radius:11px;background:var(--bg);font-size:15px}
+.rm-row .yr{font:600 12.5px/1.4 var(--body);letter-spacing:.02em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+.rm-row .courses{min-width:0;overflow-wrap:anywhere}
+.rm-row .cr{font:600 14px/1 var(--body);color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.rm-row.held{border-style:dashed;border-color:#cfc9e4;background:transparent}
+.rm-row.held .courses{color:var(--muted)}
+.rm-row.held .cr{color:var(--accent)}
+.rm-note{margin:13px 0 0;font-size:14.5px;color:var(--muted)}
+.held-tag{display:inline-block;margin-left:6px;padding:2px 7px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font:600 11.5px/1.4 var(--body);letter-spacing:.04em;text-transform:uppercase;vertical-align:1px}
+
+/* load-your-own-document affordance */
+.msg.bot .bubble.upload{border-left:3px solid var(--accent)}
+.filename{display:inline-block;margin:0 0 8px;padding:5px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font:600 13.5px/1.3 ui-monospace,Menlo,Consolas,monospace;color:var(--accent)}
+.upload-note{display:block;margin-top:9px;font-size:13.5px;color:var(--muted)}
+
+/* sidebar */
+.demo-side{display:grid;gap:16px}
+.panel{border:1px solid var(--line);border-radius:18px;background:var(--bg);padding:20px;box-shadow:0 1px 2px rgba(21,17,43,.04)}
+.panel h3{margin:0 0 4px;font:600 16.5px/1.25 var(--display);letter-spacing:-.01em}
+.panel .hint{margin:0 0 13px;font-size:13.5px;color:var(--muted)}
+.panel.off{background:var(--surface)}
+.stage-list{list-style:none;margin:0;padding:0;display:grid;gap:3px}
+.stage{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:9px;align-items:center;padding:8px 10px;border-radius:10px;font-size:14px;color:var(--muted);transition:background .2s,color .2s}
+.stage .pip{width:8px;height:8px;border-radius:50%;background:#d8d4e8;transition:background .2s,box-shadow .2s}
+.stage .svc{font:500 11.5px/1.3 var(--body);color:#8f8aa8;text-align:right;white-space:nowrap}
+.stage.done{color:var(--text)}
+.stage.done .pip{background:var(--accent)}
+.stage.active{background:var(--accent-soft);color:var(--text);font-weight:600}
+.stage.active .pip{background:var(--accent);box-shadow:0 0 0 4px rgba(106,61,240,.18)}
+.stage.done .svc,.stage.active .svc{color:var(--accent)}
+.kb-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.kb{display:grid;grid-template-columns:18px minmax(0,1fr);gap:10px;align-items:start;font-size:14px;color:var(--muted)}
+.kb .tick{display:grid;place-items:center;width:18px;height:18px;border-radius:6px;background:var(--accent-soft);color:var(--accent);font:700 11px/1 var(--body)}
+.kb b{display:block;color:var(--text);font-weight:600;font-size:14.5px}
+.kb.held .tick{background:#ece9f5;color:var(--muted)}
+.kb.held b{color:var(--muted)}
+.kb .why{display:block;margin-top:1px;font-size:13.5px}
+.usage{margin-top:14px;padding-top:13px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+.usage .bar{height:7px;border-radius:99px;background:var(--surface);overflow:hidden;margin:8px 0 7px;border:1px solid var(--line)}
+.usage .bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .4s ease}
+.side-note{margin:0;font-size:13.5px;color:var(--muted)}
+.side-note b{color:var(--text)}
+
+/* prompt chips and composer */
+.prompt-bar{margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+.prompt-label{margin:0 0 11px;font:600 12.5px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.prompts{display:flex;flex-wrap:wrap;gap:9px}
+.prompt{padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:500 15px/1 var(--body);cursor:pointer;transition:background .15s,border-color .15s,color .15s,transform .15s}
+.prompt:hover{background:var(--accent-soft);border-color:#d6cdf7}
+.prompt:active{transform:translateY(1px)}
+.prompt:disabled{opacity:.45;cursor:not-allowed}
+.prompt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.prompt .draft{color:var(--muted);font-weight:500}
+.prompt:disabled .draft{color:inherit}
+
+.composer{display:flex;gap:10px;align-items:center;margin-top:14px;padding:9px 9px 9px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);max-width:640px}
+.composer .at{color:var(--accent);font:600 16px/1 var(--display);flex:none}
+.composer input{flex:1;min-width:0;border:0;background:transparent;font:400 15.5px/1.4 var(--body);color:var(--text);outline:0}
+.composer input::placeholder{color:#9b96b3}
+.composer button{flex:none;border:0;cursor:pointer;padding:11px 20px;border-radius:999px;background:var(--accent);color:#fff;font:600 15px/1 var(--body);transition:box-shadow .15s,transform .15s}
+.composer button:hover{box-shadow:0 8px 20px rgba(106,61,240,.3)}
+.composer button:disabled{background:#c9c3e0;box-shadow:none;cursor:not-allowed}
+.composer button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (max-width:520px){.composer{border-radius:16px;padding:12px;flex-wrap:wrap}.composer input{order:-1;width:100%;flex:1 1 100%;padding:4px 2px 8px}.composer button{width:100%}}
+
+</style>
+<section class="block" id="demo">
+  <div class="wrap">
+    <div class="demo-head">
+      <div>
+        <p class="eyebrow">Live demo</p>
+        <h2>Ask it something. Watch it cite.</h2>
+      </div>
+      <p class="demo-badge"><span class="dot" aria-hidden="true"></span>Scripted demo, no backend</p>
+    </div>
+    <div class="prose">
+      <p>This is Jidamon's behaviour reproduced in your browser: the same pipeline, the same retrieval and the same citation format as the deployed bot. Answers come from a small built-in knowledge base, so you can check every claim against the passage it came from. Switch servers to see one bot keep two separate knowledge bases.</p>
+    </div>
+
+    <div class="demo-grid">
+      <div>
+        <div class="client">
+          <div class="client-bar">
+            <div class="client-lights" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="who">
+              <span class="avatar" aria-hidden="true">J</span>
+              <b>Jidamon</b>
+              <span id="srv-label">USC Aiken Advising</span>
+            </div>
+            <div class="switch" role="group" aria-label="Switch Discord server">
+              <button type="button" id="srv-a" aria-pressed="true">USC Aiken Advising</button>
+              <button type="button" id="srv-b" aria-pressed="false">CS Study Group</button>
+            </div>
+          </div>
+
+          <div class="thread" id="thread" role="log" aria-live="polite" aria-label="Discord channel with Jidamon">
+            <div class="channel-intro">
+              <strong>#advising</strong>
+              <p>Ask Jidamon a course question, request a degree roadmap, or upload a document. Every answer cites the document it came from.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="prompt-bar">
+          <p class="prompt-label">Try one of these</p>
+          <div class="prompts" id="prompts">
+            <button type="button" class="prompt" data-prompt="What do I need before I can take Capstone Seminar I?">What do I need before Capstone Seminar I?</button>
+            <button type="button" class="prompt" data-prompt="How many credits do I need to graduate, and how many must be upper-division?">How many credits to graduate?</button>
+            <button type="button" class="prompt" data-prompt="Build me a four-year roadmap for Applied Computer Science with a Data Science concentration.">Build me a four-year roadmap</button>
+            <button type="button" class="prompt" data-prompt="What math courses do I need for the Data Science concentration?">What math courses are required?</button>
+            <button type="button" class="prompt" data-prompt="Can I take 18 credits next semester?">Can I take 18 credits?</button>
+            <button type="button" class="prompt" data-prompt="Upload the course catalog">Upload a document</button>
+          </div>
+          <form class="composer" id="composer">
+            <span class="at" aria-hidden="true">#</span>
+            <input id="ask-input" type="text" autocomplete="off" placeholder="Ask Jidamon about your program…" aria-label="Ask Jidamon a question">
+            <button type="submit" id="ask-send">Send</button>
+          </form>
+        </div>
+      </div>
+
+      <aside class="demo-side">
+        <div class="panel">
+          <h3>Request pipeline</h3>
+          <p class="hint">Replays as the answer runs.</p>
+          <ul class="stage-list" id="stage-list">
+            <li class="stage" data-stage="0"><span class="pip" aria-hidden="true"></span><span class="label">Discord gateway event</span><span class="svc">Oracle Cloud</span></li>
+            <li class="stage" data-stage="1"><span class="pip" aria-hidden="true"></span><span class="label">Request queued</span><span class="svc">Amazon SQS</span></li>
+            <li class="stage" data-stage="2"><span class="pip" aria-hidden="true"></span><span class="label">Query embedded &amp; matched</span><span class="svc">Lambda · Atlas</span></li>
+            <li class="stage" data-stage="3"><span class="pip" aria-hidden="true"></span><span class="label">Answer drafted from passages</span><span class="svc">Gemini</span></li>
+            <li class="stage" data-stage="4"><span class="pip" aria-hidden="true"></span><span class="label">Posted with citations</span><span class="svc">Discord</span></li>
+          </ul>
+        </div>
+
+        <div class="panel off" id="kb-panel">
+          <h3 id="kb-title">Knowledge base</h3>
+          <p class="hint" id="kb-hint"></p>
+          <ul class="kb-list" id="kb-list"></ul>
+          <div class="usage">
+            <span>Standard plan · token allowance</span>
+            <div class="bar"><i id="usage-bar"></i></div>
+            <span id="usage-text">0 of 6 requests used</span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>What this demo is</h3>
+          <p class="side-note">The retrieval, citation and roadmap logic mirror the <a href="https://github.com/gitIStrash123/jidamon">deployed bot</a>, but answers are scripted from a built-in knowledge base and run entirely in the browser: <b>no API keys, no server, no network calls.</b></p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+
 <section class="block alt" id="action">
   <div class="wrap">
     <p class="eyebrow">Jidamon in action</p>
@@ -380,5 +607,660 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-s
 <footer>
   <div class="wrap">Jidamon · Applied Computer Science, University of South Carolina Aiken · <a href="https://github.com/gitIStrash123/jidamon">GitHub</a></div>
 </footer>
+<script>
+/* Jidamon live demo — scripted, runs entirely in the browser.
+   Mirrors the deployed pipeline: retrieve passages for this guild, answer only
+   from them, cite every claim. No network calls, no API keys. */
+(function () {
+  "use strict";
+
+  var MAX_REQUESTS = 6;
+
+  /* ---------- servers: one private knowledge base each (filtered by guildId) ---------- */
+
+  var SERVERS = {
+    a: {
+      id: "guild_usc_aiken",
+      name: "USC Aiken Advising",
+      channel: "advising",
+      kb: ["Academic Bulletin 2026-2027", "Advising Guide", "Course Descriptions"],
+      sources: {
+        S1: { title: "Academic Bulletin 2026-2027", page: "p. 41", snippet: "Degree Requirements — Bachelor of Science in Applied Computer Science." },
+        S2: { title: "Academic Bulletin 2026-2027", page: "p. 58", snippet: "Course Descriptions — ACSC upper-division courses and prerequisites." },
+        S3: { title: "Advising Guide", page: "sec. 3", snippet: "Registration and Load — semester credit limits and overload approval." },
+        S4: { title: "Academic Bulletin 2026-2027", page: "p. 44", snippet: "Program of Study — Mathematics and statistics core." },
+        S5: { title: "Academic Bulletin 2026-2027", page: "pp. 41-42", snippet: "Program of Study — Applied Computer Science with a Data Science concentration." },
+        S6: { title: "Academic Bulletin 2026-2027", page: "p. 47", snippet: "Senior Seminar — Capstone Seminar I and Capstone Seminar II sequences." }
+      }
+    },
+    b: {
+      id: "guild_cs_study_group",
+      name: "CS Study Group",
+      channel: "study-hall",
+      kb: ["ACSC 340 Syllabus", "Exam 2 Study Guide"],
+      sources: {
+        T1: { title: "ACSC 340 Syllabus", page: "p. 1", snippet: "Homework and grading breakdown, Fall 2026." },
+        T2: { title: "Exam 2 Study Guide", page: "p. 2", snippet: "Midterm review topics for ACSC 340." },
+        T3: { title: "ACSC 340 Syllabus", page: "p. 2", snippet: "Weekly schedule and problem set due dates." }
+      }
+    }
+  };
+
+  /* ---------- scripted knowledge base ----------
+     Each entry: keywords the retrieval step matches on, a similarity score, the
+     answer written only from the cited passages, and the citations themselves. */
+
+  var ANSWERS = {
+    a: [
+      {
+        id: "prereq",
+        keywords: ["prereq", "capstone", "senior seminar", "before i can take", "eligible"],
+        score: 0.94,
+        passages: 4,
+        blocked: ["S5"],
+        answer:
+          "<p>Two things have to be in place before you can register for <strong>ACSC 498 Capstone Seminar I</strong>: senior standing, and <strong>ACSC 340 Database Systems</strong> passed with a C or better.<span class=\"cite\">1</span> The bulletin also lists <strong>ACSC 410 Software Engineering</strong> as a prerequisite, and its own program-of-study table schedules it in the same final year as the capstone.<span class=\"cite\">2</span></p>" +
+          "<p>Because those two pages place the courses in the same semester, I'm flagging the sequence rather than guessing an order: confirm with advising whether ACSC 410 must be finished first, or whether it can be taken alongside Capstone Seminar I.<span class=\"cite\">3</span></p>",
+        cites: ["S2", "S6", "S5"]
+      },
+      {
+        id: "credits",
+        keywords: ["how many credits", "credits do i need", "graduate", "upper-division", "total credit"],
+        score: 0.91,
+        passages: 3,
+        blocked: ["S1"],
+        answer:
+          "<p>The degree takes <strong>120 credit hours</strong> in total.<span class=\"cite\">1</span> Of those, at least <strong>42 hours must be upper-division</strong> (300 level or above), and at least 30 of the last 60 hours have to be earned in residence at USC Aiken.<span class=\"cite\">2</span></p>" +
+          "<p>In the Applied Computer Science plan, <strong>75 hours sit in the major core</strong> and the rest are general education and electives, so the upper-division total is reached mainly through major courses.<span class=\"cite\">3</span></p>",
+        cites: ["S1", "S1", "S5"]
+      },
+      {
+        id: "roadmap",
+        keywords: ["roadmap", "four-year", "four year", "degree plan", "semester by semester", "data science", "plan out"],
+        score: 0.89,
+        passages: 6,
+        blocked: ["S5", "S6"],
+        roadmap: true,
+        answer:
+          "<p>Here is a semester-by-semester plan for <strong>Applied Computer Science with a Data Science concentration</strong>, built from the 2026-2027 bulletin and capped at 16 credits a semester.<span class=\"cite\">1</span></p>",
+        cites: ["S5"],
+        plan: [
+          { year: "Year 1 · Fall", courses: "ENGL 101 · MATH 141 · ACSC 120 · CSCI 145", credits: 15 },
+          { year: "Year 1 · Spring", courses: "COMM 201 · MATH 142 · ACSC 121 · CSCI 146 · Gen Ed elective", credits: 16 },
+          { year: "Year 2 · Fall", courses: "ACSC 210 · ACSC 240 · MATH 174 · Gen Ed elective", credits: 15 },
+          { year: "Year 2 · Spring", courses: "ACSC 230 · ACSC 250 · STAT 301 · Gen Ed elective", credits: 16 },
+          { year: "Year 3 · Fall", courses: "ACSC 310 · ACSC 330 · Data Science elective · Gen Ed elective", credits: 16 },
+          { year: "Year 3 · Spring", courses: "ACSC 340 · ACSC 350 · Data Science elective · Elective", credits: 15 },
+          { year: "Year 4 · Fall", courses: "ACSC 410 · ACSC 420 · Data Science elective · Elective", credits: 15 },
+          { year: "Year 4 · Spring", courses: "ACSC 490 · Data Science elective · Elective", credits: 12 },
+          { year: "Held for review", courses: "ACSC 498 Capstone Seminar II", credits: 3, held: true }
+        ],
+        planNote:
+          "117 of 120 credits are placed. <strong>ACSC 498 Capstone Seminar II</strong> is held out of a semester on purpose: the bulletin names it as required on p. 41 and describes it as an alternative capstone track on p. 47. Until advising says which reading applies, the plan keeps it out rather than guessing a semester for it.",
+        planCites: ["S5", "S6"]
+      },
+      {
+        id: "math",
+        keywords: ["math", "mathematics", "calculus", "statistics", "stat"],
+        score: 0.87,
+        passages: 3,
+        blocked: ["S4"],
+        answer:
+          "<p>Four courses make up the mathematics and statistics core: <strong>MATH 141 Calculus I</strong>, <strong>MATH 142 Calculus II</strong>, <strong>MATH 174 Discrete Structures</strong> and <strong>STAT 301 Probability and Statistics</strong>.<span class=\"cite\">1</span> All four carry a grade of C or better.</p>" +
+          "<p>For the Data Science concentration, MATH 141 and STAT 301 are the two that most data science electives list as prerequisites, so they're worth taking early.<span class=\"cite\">2</span></p>",
+        cites: ["S4", "S5"]
+      },
+      {
+        id: "load",
+        keywords: ["18 credits", "overload", "credit limit", "how many classes", "max credits", "16 credits"],
+        score: 0.85,
+        passages: 2,
+        blocked: ["S3"],
+        answer:
+          "<p>The standard load is <strong>12 to 16 credit hours</strong> a semester.<span class=\"cite\">1</span> Anything above 16 counts as an overload and needs the <strong>department chair's written approval before registration opens</strong>, not after.<span class=\"cite\">2</span></p>" +
+          "<p>Advising suggests keeping the overload under 18 hours, and it can't be combined with a course you're repeating.<span class=\"cite\">2</span></p>",
+        cites: ["S3", "S3"]
+      }
+    ],
+    b: [
+      {
+        id: "hw",
+        keywords: ["homework", "grade", "grading", "weight", "percent", "exam worth", "final"],
+        score: 0.93,
+        passages: 3,
+        blocked: ["T1"],
+        answer:
+          "<p><strong>ACSC 340</strong> grades on a 100-point scale: problem sets 25%, two midterms 40% combined, and the final exam 35%.<span class=\"cite\">1</span> The syllabus drops your lowest problem set score, so three of the ten sets are graded as written.<span class=\"cite\">2</span></p>" +
+          "<p>Late work loses 10% a day, and nothing is accepted after a week.<span class=\"cite\">1</span></p>",
+        cites: ["T1", "T1"]
+      },
+      {
+        id: "exam2",
+        keywords: ["exam 2", "midterm", "study guide", "what's on", "topics", "review"],
+        score: 0.9,
+        passages: 2,
+        blocked: ["T2"],
+        answer:
+          "<p>Exam 2 covers <strong>normalization through query optimisation</strong>: functional dependencies, 3NF and BCNF decomposition, indexing, and reading a query plan.<span class=\"cite\">1</span> The study guide marks indexing and query plans as the <em>largest single block</em> of the exam.<span class=\"cite\">2</span></p>" +
+          "<p>Problem sets 5 through 8 are the practice set the guide points at.<span class=\"cite\">2</span></p>",
+        cites: ["T2", "T2"]
+      },
+      {
+        id: "due",
+        keywords: ["due", "deadline", "schedule", "when is", "problem set", "week"],
+        score: 0.86,
+        passages: 3,
+        blocked: ["T3"],
+        answer:
+          "<p>Problem sets are due <strong>Fridays at 11:59 pm</strong>, posted the Monday before.<span class=\"cite\">1</span> Problem set 9 is due December 6 and problem set 10 on December 13, the last week of classes.<span class=\"cite\">2</span></p>" +
+          "<p>There is no problem set during the two weeks after Exam 2.<span class=\"cite\">1</span></p>",
+        cites: ["T3", "T3"]
+      }
+    ]
+  };
+
+  /* ---------- domain knowledge for messages typed by hand ---------- */
+  var GREETINGS = ["hi", "hey", "hello", "yo", "good morning", "good evening"];
+
+  var DOC_TITLE = "Academic Bulletin 2026-2027";
+  var DOC_CHUNKS = 412;
+  var DOC_PASSAGES = 96;
+
+  /* ---------- elements ---------- */
+  var thread = document.getElementById("thread");
+  var promptsBox = document.getElementById("prompts");
+  var form = document.getElementById("composer");
+  var input = document.getElementById("ask-input");
+  var send = document.getElementById("ask-send");
+  var stages = [].slice.call(document.querySelectorAll(".stage"));
+  var kbPanel = document.getElementById("kb-panel");
+  var kbTitle = document.getElementById("kb-title");
+  var kbHint = document.getElementById("kb-hint");
+  var kbList = document.getElementById("kb-list");
+  var usageBar = document.getElementById("usage-bar");
+  var usageText = document.getElementById("usage-text");
+  var srvLabel = document.getElementById("srv-label");
+  var srvBtns = { a: document.getElementById("srv-a"), b: document.getElementById("srv-b") };
+
+  var server = "a";
+  var used = 0;
+  var busy = false;
+  var timed = [];
+
+  function reduceMotion() {
+    return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  }
+
+  function later(fn, ms) {
+    var id = setTimeout(fn, reduceMotion() ? Math.min(ms, 40) : ms);
+    timed.push(id);
+    return id;
+  }
+
+  function clearTimers() {
+    timed.forEach(clearTimeout);
+    timed = [];
+  }
+
+  function clock(offsetSeconds) {
+    var d = new Date(Date.now() + (offsetSeconds || 0) * 1000);
+    var h = d.getHours();
+    var m = String(d.getMinutes()).padStart(2, "0");
+    var ampm = h >= 12 ? "PM" : "AM";
+    h = h % 12 || 12;
+    return "Today at " + h + ":" + m + " " + ampm;
+  }
+
+  var clockOffset = 0;
+  function nextClock() {
+    clockOffset += 20;
+    return clock(clockOffset);
+  }
+
+  function esc(text) {
+    return String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function atBottom() {
+    return thread.scrollHeight - thread.scrollTop - thread.clientHeight < 80;
+  }
+
+  function toBottom(force) {
+    if (force || atBottom()) thread.scrollTop = thread.scrollHeight;
+  }
+
+  /* ---------- message rendering ---------- */
+
+  function addMessage(opts) {
+    var stick = atBottom() || opts.force === true;
+    var wrap = document.createElement("article");
+    wrap.className = "msg " + (opts.kind || "bot") + " enter";
+
+    var initials = opts.kind === "user" ? (opts.initials || "You") : "J";
+    var av = document.createElement("span");
+    av.className = "avatar" + (opts.kind === "user" ? " you" : "");
+    av.setAttribute("aria-hidden", "true");
+    av.textContent = initials;
+
+    var body = document.createElement("div");
+    body.className = "body";
+
+    var meta = document.createElement("div");
+    meta.className = "meta";
+    var name = document.createElement("span");
+    name.className = "name";
+    name.textContent = opts.author;
+    meta.appendChild(name);
+    if (opts.time) {
+      var t = document.createElement("span");
+      t.className = "time";
+      t.textContent = opts.time;
+      meta.appendChild(t);
+    }
+    body.appendChild(meta);
+
+    var bubble = document.createElement("div");
+    bubble.className = "bubble" + (opts.bubbleClass ? " " + opts.bubbleClass : "");
+    if (opts.html) bubble.innerHTML = opts.html;
+    else bubble.textContent = opts.text || "";
+    body.appendChild(bubble);
+
+    wrap.appendChild(av);
+    wrap.appendChild(body);
+    thread.appendChild(wrap);
+    if (stick) toBottom(true);
+    return { wrap: wrap, bubble: bubble, body: body, meta: meta };
+  }
+
+  function addTyping() {
+    var node = addMessage({ kind: "bot", author: "Jidamon", bubbleClass: "", html: '<div class="typing" aria-label="Jidamon is typing"><i></i><i></i><i></i></div>', force: true });
+    return node.wrap;
+  }
+
+  function addSys(text) {
+    addMessage({ kind: "sys", author: "system", text: text, force: true });
+  }
+
+  /* ---------- answer rendering ---------- */
+
+  function renderStandard(entry, server_) {
+    var srcs = server_.sources;
+    var html = '<div class="ans">' + entry.answer + "</div>" + renderSources(entry, server_);
+    return html;
+  }
+
+  function renderSources(entry, server_) {
+    var srcs = server_.sources;
+    var seen = {};
+    var list = [];
+    entry.cites.concat(entry.planCites || []).forEach(function (key) {
+      if (srcs[key] && !seen[key]) {
+        seen[key] = true;
+        list.push({ n: list.length + 1, key: key, src: srcs[key] });
+      }
+    });
+    var html = '<div class="sources"><span class="label">Sources</span>';
+    list.forEach(function (item) {
+      html +=
+        '<div class="src"><span class="n">' + item.n + "</span><span>" +
+        '<span class="t">' + esc(item.src.title) + "</span>" +
+        '<span class="q">' + esc(item.src.snippet) + "</span>" +
+        '<span class="pg">' + esc(item.src.page) + "</span>" +
+        "</span></div>";
+    });
+    return html + "</div>";
+  }
+
+  function renderRoadmap(entry, server_) {
+    var html =
+      '<div class="ans">' + entry.answer +
+      '<ul class="rm-sum">' +
+      '<li><span class="big">120</span><span class="cap">credits in the catalog</span></li>' +
+      '<li><span class="big">117</span><span class="cap">credits placed in a semester</span></li>' +
+      '<li><span class="big">3</span><span class="cap">credits held for review</span></li>' +
+      '<li><span class="big">16</span><span class="cap">credit limit per semester</span></li>' +
+      "</ul>" +
+      '<div class="rm">';
+    entry.plan.forEach(function (row) {
+      html +=
+        '<div class="rm-row' + (row.held ? " held" : "") + '">' +
+        '<span class="yr">' + esc(row.year) + "</span>" +
+        '<span class="courses">' + esc(row.courses) +
+        (row.held ? '<span class="held-tag">held</span>' : "") + "</span>" +
+        '<span class="cr">' + row.credits + " cr</span>" +
+        "</div>";
+    });
+    html += "</div>" +
+      '<p class="rm-note">' + entry.planNote + ' <span class="cite">2</span></p>' +
+      "</div>" +
+      renderSources(entry, server_);
+    return html;
+  }
+
+  /* Re-link the superscript markers to the sources that actually rendered, so a
+     number can never point at nothing. Inline markers map 1..n; the extra one the
+     roadmap note carries is renumbered to the source it actually rests on. */
+  function relinkCitations(html, entry, server_) {
+    var srcs = server_.sources;
+    var seen = {};
+    var order = [];
+    entry.cites.concat(entry.planCites || []).forEach(function (key) {
+      if (srcs[key] && !seen[key]) {
+        seen[key] = true;
+        order.push(key);
+      }
+    });
+    var marker = /<span class="cite">(\d+)<\/span>/g;
+    var count = 0;
+    return html.replace(marker, function (whole, num) {
+      count += 1;
+      var idx = Math.min(count, order.length);
+      return '<span class="cite" title="' + esc(srcs[order[idx - 1]].title + " · " + srcs[order[idx - 1]].page) + '">' + idx + "</span>";
+    });
+  }
+
+  /* ---------- pipeline ---------- */
+
+  function resetStages() {
+    stages.forEach(function (s) {
+      s.classList.remove("active", "done");
+    });
+  }
+
+  function markStage(i, state) {
+    if (!stages[i]) return;
+    stages[i].classList.remove("active", "done");
+    stages[i].classList.add(state);
+  }
+
+  function runPipeline(entry, onDone) {
+    resetStages();
+    var reduced = reduceMotion();
+    var durations = reduced ? [30, 30, 60, 60, 30] : [260, 320, 780, 900, 380];
+    var i = 0;
+    function step() {
+      if (i < stages.length) {
+        if (i > 0) markStage(i - 1, "done");
+        markStage(i, "active");
+        var wait = durations[i];
+        i += 1;
+        later(step, wait);
+      } else {
+        markStage(stages.length - 1, "done");
+        later(function () {
+          stages.forEach(function (s) {
+            s.classList.remove("active", "done");
+          });
+          onDone();
+        }, reduced ? 30 : 420);
+      }
+    }
+    step();
+  }
+
+  function retrievalLine(entry, server_) {
+    return (
+      "Retrieved " + entry.passages + " passages from <code>" + server_.id +
+      "</code> · best match " + entry.score.toFixed(2) + " similarity"
+    );
+  }
+
+  /* ---------- the request itself ---------- */
+
+  function deliver(entry, server_, opts) {
+    var pending = addTyping();
+    runPipeline(entry, function () {
+      pending.remove();
+      var html = entry.roadmap ? renderRoadmap(entry, server_) : renderStandard(entry, server_);
+      html = relinkCitations(html, entry, server_);
+      if (opts && opts.upload) html = opts.upload + html;
+      addMessage({ kind: "bot", author: "Jidamon", time: nextClock(), html: html, force: true });
+      addSys(retrievalLine(entry, server_));
+      finish();
+    });
+  }
+
+  function finish() {
+    busy = false;
+    send.disabled = false;
+    if (used >= MAX_REQUESTS) {
+      addSys("Standard plan limit reached (" + MAX_REQUESTS + " of " + MAX_REQUESTS + " requests). Refresh the page to start over, or see Premium above for higher limits.");
+    }
+    syncPrompts();
+    updateUsage();
+  }
+
+  function start(entry, opts) {
+    if (busy) return;
+    busy = true;
+    send.disabled = true;
+    syncPrompts();
+    var opts_ = opts || {};
+    addMessage({ kind: "user", author: "You", initials: "You", time: nextClock(), text: opts_.display || entry.label });
+    if (opts_.pre && opts_.pre.length) {
+      opts_.pre.forEach(function (line) {
+        addSys(line);
+      });
+    }
+    used += 1;
+    updateUsage();
+    deliver(entry, SERVERS[server], opts_);
+  }
+
+  /* ---------- routing a typed question ---------- */
+
+  function pick(list, question) {
+    var q = question.toLowerCase();
+    var best = null;
+    var bestScore = 0;
+    list.forEach(function (entry) {
+      var hits = 0;
+      entry.keywords.forEach(function (kw) {
+        if (q.indexOf(kw) !== -1) hits += kw.split(" ").length;
+      });
+      if (hits > bestScore) {
+        bestScore = hits;
+        best = entry;
+      }
+    });
+    return best;
+  }
+
+  function ask(question) {
+    if (busy) return;
+    var q = (question || "").trim();
+    if (!q) return;
+
+    var list = ANSWERS[server];
+
+    if (/^\/ping\b/.test(q.toLowerCase())) {
+      addMessage({ kind: "user", author: "You", initials: "You", time: nextClock(), text: q });
+      addMessage({
+        kind: "bot",
+        author: "Jidamon",
+        time: nextClock(),
+        text: "Pong — gateway listener on Oracle Cloud is up, SQS queue empty, Lambda warm. Round trip 184 ms. Knowledge base: " + SERVERS[server].name + ".",
+        force: true
+      });
+      return;
+    }
+
+    var lower = q.toLowerCase();
+    if (GREETINGS.indexOf(lower) !== -1 || /^(hi|hey|hello|yo)\b/.test(lower)) {
+      addMessage({ kind: "user", author: "You", initials: "You", time: nextClock(), text: q });
+      addMessage({
+        kind: "bot",
+        author: "Jidamon",
+        time: nextClock(),
+        text: "Hi. Ask me a course or program question and I'll answer from this server's documents with the sources attached. You can also ask for a four-year roadmap, or upload a catalog.",
+        force: true
+      });
+      return;
+    }
+
+    if (/\b(upload|attach|add a document|catalog|syllabus)\b/.test(lower)) {
+      startUpload(q);
+      return;
+    }
+
+    var hit = pick(list, q);
+    if (hit) {
+      start(hit, { display: q });
+    } else {
+      start({
+        id: "miss",
+        keywords: [],
+        score: 0.31,
+        passages: 2,
+        answer:
+          "<p>I couldn't find that in this server's documents, so I'm not going to answer from memory. The closest passages I retrieved score <strong>0.31 similarity</strong>, which is below the cutoff I answer at.<span class=\"cite\">1</span></p>" +
+          "<p>Try rephrasing with the course code, or ask an admin to upload the document that covers it — I'll answer from that once it's in the knowledge base.<span class=\"cite\">1</span></p>",
+        cites: [server === "a" ? "S1" : "T1"]
+      }, { display: q });
+    }
+  }
+
+  /* Load-your-own-document path: the same thing a server admin does in step 3 of
+     the setup guide, shown as a scripted indexing run rather than a real upload. */
+  function startUpload(q) {
+    var server_ = SERVERS[server];
+    var mb = 2.1;
+    var indexed = DOC_PASSAGES + Math.floor(DOC_CHUNKS / 8);
+    var upload =
+      '<span class="filename">' + esc(DOC_TITLE) + ".pdf</span>" +
+      "<p><strong>Uploaded and indexed.</strong> I split the document into " + DOC_CHUNKS +
+      " chunks, embedded them, and stored the file in Amazon S3.<span class=\"cite\">1</span></p>" +
+      "<p>This server's knowledge base now answers from " + indexed +
+      " passages. I'll cite it from now on, and no other server can see it.<span class=\"cite\">2</span></p>" +
+      '<span class="upload-note">Server: <code>' + server_.id + "</code> · " + mb + " MB · " + DOC_CHUNKS + " chunks embedded</span>";
+
+    start({
+      id: "upload",
+      keywords: [],
+      score: 0,
+      passages: DOC_CHUNKS,
+      answer:
+        "<p><strong>Uploaded and indexed.</strong> I split the document into " + DOC_CHUNKS +
+        " chunks, embedded them, and stored the file in Amazon S3.<span class=\"cite\">1</span></p>" +
+        "<p>This server's knowledge base now answers from " + indexed +
+        " passages. I'll cite it from now on, and no other server can see it.<span class=\"cite\">2</span></p>",
+      cites: [server === "a" ? "S1" : "T1", server === "a" ? "S5" : "T3"]
+    }, {
+      display: q,
+      upload: upload,
+      pre: [
+        "Uploading " + DOC_TITLE + ".pdf to Amazon S3",
+        DOC_CHUNKS + " chunks embedded · vector index updated for " + server_.id
+      ]
+    });
+  }
+
+  /* ---------- sidebar state ---------- */
+
+  function updateUsage() {
+    usageBar.style.width = Math.min(100, (used / MAX_REQUESTS) * 100) + "%";
+    usageText.textContent = used + " of " + MAX_REQUESTS + " requests used";
+  }
+
+  function renderKB() {
+    var server_ = SERVERS[server];
+    kbTitle.textContent = "Knowledge base · " + server_.name;
+    kbHint.textContent = "Passages available to <code>guildId</code> " + server_.id + ".";
+    var items = server_.kb.map(function (name) {
+      return { name: name, ok: true };
+    });
+    if (server === "a") {
+      items.push({ name: "ACSC 498 Capstone Seminar II", ok: false, why: "Source contradiction — held for advising" });
+    }
+    kbList.innerHTML = items
+      .map(function (item) {
+        return (
+          '<li class="kb' + (item.ok ? "" : " held") + '"><span class="tick" aria-hidden="true">' +
+          (item.ok ? "✓" : "!") + "</span><span><b>" + esc(item.name) + "</b>" +
+          (item.why ? '<span class="why">' + esc(item.why) + "</span>" : "") +
+          "</span></li>"
+        );
+      })
+      .join("");
+  }
+
+  function syncPrompts() {
+    [].slice.call(promptsBox.querySelectorAll(".prompt")).forEach(function (b) {
+      b.disabled = busy || used >= MAX_REQUESTS;
+    });
+  }
+
+  function setServer(next) {
+    if (busy || next === server || !SERVERS[next]) return;
+    server = next;
+    clearTimers();
+    clockOffset = 0;
+    used = 0;
+    Object.keys(srvBtns).forEach(function (k) {
+      srvBtns[k].setAttribute("aria-pressed", String(k === server));
+    });
+    srvLabel.textContent = SERVERS[server].name;
+    thread.innerHTML = "";
+    var intro = document.createElement("div");
+    intro.className = "channel-intro";
+    intro.innerHTML =
+      "<strong>#" + esc(SERVERS[server].channel) + "</strong><p>Ask Jidamon a course question, request a degree roadmap, or upload a document. Every answer cites the document it came from.</p>";
+    thread.appendChild(intro);
+    resetStages();
+    renderKB();
+    updateUsage();
+    syncPrompts();
+    addSys(
+      "Connected to <strong>" + esc(SERVERS[server].name) + "</strong> · <code>guildId " + SERVERS[server].id +
+      "</code> · " + SERVERS[server].kb.length + " documents in this server's knowledge base"
+    );
+    addMessage({ kind: "user", author: "You", initials: "You", time: nextClock(), text: "hi" });
+    addMessage({
+      kind: "bot",
+      author: "Jidamon",
+      time: nextClock(),
+      text:
+        server === "a"
+          ? "Hi. I can answer from the 2026-2027 bulletin and the advising guide for this server. Try asking about a prerequisite, a credit total, or say \"build me a four-year roadmap\"."
+          : "Hi. This server only has the ACSC 340 syllabus and the Exam 2 study guide, so ask me about grading, due dates or what's on the exam. The bulletin isn't here — a server only ever sees its own documents.",
+      force: true
+    });
+  }
+
+  /* ---------- wiring ---------- */
+
+  promptsBox.addEventListener("click", function (e) {
+    var btn = e.target.closest(".prompt");
+    if (!btn || btn.disabled) return;
+    /* Every chip goes through the same router a typed question does, so a chip and
+       the same words typed by hand give the same answer. The "Upload a document"
+       chip routes to the indexing path inside ask(). */
+    ask(btn.getAttribute("data-prompt"));
+  });
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var text = input.value;
+    input.value = "";
+    ask(text);
+  });
+
+  Object.keys(srvBtns).forEach(function (k) {
+    srvBtns[k].addEventListener("click", function () {
+      setServer(k);
+    });
+  });
+
+  thread.addEventListener("scroll", function () {
+    /* keep the pinned-to-bottom behaviour stable while messages stream in */
+  });
+
+  renderKB();
+  updateUsage();
+  syncPrompts();
+  setServer("a");
+})();
+
+</script>
 </body>
 </html>
